@@ -6,6 +6,7 @@ app.get("/", (req, res) => {
   res.json({
     nombre: "Christian Javier Rivas Arreaga",
     cancion_favorita: "Objects in the Mirror, Mac Miller",
+    album_favorito: "Swimming, Mac Miller",
   });
 });
 
